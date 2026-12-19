@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#080d1d">
+  <title>LAGA ROWZY — Trusted Since 2025</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@700;800;900&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="topbar">
+  <a class="brand" href="#home">LR<span>•</span></a>
+  <button class="menu-toggle" id="menuToggle" aria-label="Buka menu">☰</button>
+  <nav id="nav">
+    <a href="#home">HOME</a><a href="#players">SEARCH PLAYER</a><a href="#event">EVENT</a>
+    <a href="#announcement">ANNOUNCEMENT</a><a href="#history">HISTORY</a><a href="#rules">RULES</a>
+    <a href="#contact">CONTACT</a><a href="#fee">KALKULATOR FEE</a>
+  </nav>
+</header>
+<main>
+<section class="hero section" id="home">
+  <div class="hero-copy">
+    <p class="eyebrow"><span class="pulse"></span> GAMING COMMUNITY PLATFORM</p>
+    <h1>LAGA <span>ROWZY</span></h1>
+    <p class="hero-sub">TEMPAT PLAYER MENCARI NAMA &amp; INFO SEPUTAR LAGA ROWZY</p>
+    <p class="trusted">TRUSTED SINCE 2025</p>
+    <div class="actions"><a class="btn primary" href="#event">EXPLORE EVENT</a><a class="btn ghost" href="#players">SEARCH PLAYER</a><a class="btn soft" href="#contact">JOIN COMMUNITY ↗</a></div>
+  </div>
+  <div class="hero-art" aria-hidden="true"><div class="orbit orbit-one"></div><div class="orbit orbit-two"></div><div class="emblem">LR</div><span class="art-tag">EST. 2025</span></div>
+</section>
+
+<section class="section" id="players">
+  <div class="section-head"><div><p class="eyebrow">PLAYER DIRECTORY</p><h2>PLAYER <span>DATABASE</span></h2><p>Temukan informasi player melalui pencarian nama.</p></div><span class="section-index">01 / DATABASE</span></div>
+  <div class="search-panel"><div class="search-line"><input id="playerSearch" type="search" placeholder="Ketik nama player..." autocomplete="off"><button class="btn primary" id="searchBtn">SEARCH</button><button class="btn ghost" id="clearSearch">CLEAR</button></div><div class="result-meta" id="playerMeta">Memuat database player...</div><div class="player-grid" id="playerResults"><div class="empty-state">DATABASE KOSONG <small>Data player akan muncul di sini setelah admin menambahkannya.</small></div></div></div>
+</section>
+
+<section class="section" id="event">
+  <div class="section-head"><div><p class="eyebrow">COMMUNITY ACTIVITIES</p><h2>EVENT <span>SPECIAL</span></h2><p>Informasi event komunitas Laga Rowzy.</p></div><span class="section-index">02 / EVENT</span></div>
+  <div class="event-grid">
+    <article class="event-card featured"><div class="event-top"><span class="event-chip">COMMUNITY EVENT</span><span class="diamond">◆</span></div><h3>EVENT WIN STREAK ROWZY</h3><div class="reward"><div><small>WIN STREAK 3× PICK 10K+</small><strong>FREE Rp30.000</strong></div><div><small>WIN STREAK 5× PICK 10K+</small><strong>FREE Rp70.000</strong></div></div><p class="event-note">Hanya satu kategori event yang dapat dipilih, yaitu WS 3× atau WS 5×. Setelah klaim terverifikasi, progres event di-reset.</p><p class="event-end">ENJOY THE EVENT ◆</p><a class="btn primary full" href="https://wa.me/6283162228893?text=Halo%20Admin%2C%20saya%20ingin%20bertanya%20tentang%20aktivitas%20komunitas%20non-taruhan." target="_blank" rel="noopener">INFO ADMIN ↗</a></article>
+    <article class="event-card"><div class="event-top"><span class="event-chip">PLAYER SPOTLIGHT</span><span class="diamond">◆</span></div><h3>EVENT WIN STREAK PLAYER ROWZY</h3><div class="reward"><div><small>WIN STREAK 3×</small><strong>FREE Rp50.000</strong></div><div><small>WIN STREAK 5×</small><strong>FREE Rp100.000</strong></div></div><p class="event-note">Detail aktivitas dan ketentuan komunitas dapat ditanyakan langsung kepada admin.</p><a class="btn ghost full" href="https://wa.me/6283162228893?text=Halo%20Admin%2C%20saya%20ingin%20bertanya%20tentang%20aktivitas%20komunitas%20non-taruhan." target="_blank" rel="noopener">INFO ADMIN ↗</a></article>
+  </div>
+  <p class="muted tiny">Info event ditampilkan sebagai informasi komunitas. Website ini tidak menyediakan taruhan, deposit, atau transaksi perjudian.</p>
+</section>
+
+<section class="section" id="announcement">
+  <div class="section-head"><div><p class="eyebrow">WHAT'S NEW</p><h2>LATEST <span>ANNOUNCEMENT</span></h2><p>Update terbaru dari komunitas.</p></div><span class="section-index">03 / UPDATE</span></div>
+  <div class="content-grid" id="announcementList"><div class="empty-state">BELUM ADA PENGUMUMAN<small>Pengumuman terbaru akan tampil di sini.</small></div></div>
+</section>
+
+<section class="section" id="history">
+  <div class="section-head"><div><p class="eyebrow">OUR STORY</p><h2>OUR <span>JOURNEY</span></h2><p>LAGA ROWZY — TRUSTED SINCE 2025</p></div><span class="section-index">04 / HISTORY</span></div>
+  <div class="timeline" id="historyList"><article class="timeline-item"><span class="timeline-year">2025</span><div class="timeline-card"><span class="event-chip">THE BEGINNING</span><h3>Awal perjalanan LAGA ROWZY</h3><p>Awal perjalanan komunitas.</p></div></article><article class="timeline-item"><span class="timeline-year">2026</span><div class="timeline-card"><span class="event-chip">THE DEVELOPMENT</span><h3>Perjalanan dan perkembangan komunitas</h3><p>Dokumentasi perkembangan akan ditambahkan oleh admin.</p></div></article></div>
+</section>
+
+<section class="section" id="rules">
+  <div class="section-head"><div><p class="eyebrow">PLAY FAIR, STAY CONNECTED</p><h2>COMMUNITY <span>RULES</span></h2><p>Pedoman untuk menjaga komunitas tetap tertib.</p></div><span class="section-index">05 / GUIDELINES</span></div>
+  <div class="rules-grid">
+    <article class="rule"><b>01</b><p>Periksa detail informasi sebelum melakukan transaksi yang sah.</p></article>
+    <article class="rule"><b>02</b><p>Pastikan identitas penerima sesuai informasi resmi.</p></article>
+    <article class="rule"><b>03</b><p>Simpan bukti transaksi yang sah.</p></article>
+    <article class="rule"><b>04</b><p>Hubungi admin jika terdapat kendala.</p></article>
+    <article class="rule"><b>05</b><p>Hormati seluruh anggota komunitas.</p></article>
+    <article class="rule"><b>06</b><p>Hindari spam dan penyebaran informasi palsu.</p></article>
+  </div>
+</section>
+
+<section class="section" id="fee">
+  <div class="section-head"><div><p class="eyebrow">QUICK CALCULATION</p><h2>KALKULASI <span>FEE</span></h2><p>Kalkulator nominal dan biaya layanan umum.</p></div><span class="section-index">06 / CALCULATOR</span></div>
+  <div class="calculator"><div class="calc-display"><label for="amount">NOMINAL (RP)</label><input id="amount" inputmode="numeric" placeholder="100.000"><div class="fee-rate">FEE RATE <strong>10%</strong></div></div><div class="calc-results"><div><span>Nominal</span><strong id="outAmount">Rp0</strong></div><div><span>Fee 10%</span><strong id="outFee">Rp0</strong></div><div class="calc-total"><span>Total setelah fee</span><strong id="outTotal">Rp0</strong></div><button class="btn ghost full" id="resetCalc">RESET</button></div></div>
+</section>
+
+<section class="section" id="contact">
+  <div class="section-head"><div><p class="eyebrow">GET IN TOUCH</p><h2>CONTACT <span>ADMIN</span></h2><p>Hubungi admin untuk pertanyaan komunitas.</p></div><span class="section-index">07 / CONTACT</span></div>
+  <div class="admin-grid"><article class="admin-card"><div class="admin-avatar">R</div><p class="eyebrow">ADMIN 01</p><h3>ROWZY</h3><a class="btn primary full" href="https://wa.me/6283162228893" target="_blank" rel="noopener">CHAT ADMIN ↗</a></article><article class="admin-card"><div class="admin-avatar purple">N</div><p class="eyebrow">ADMIN 02</p><h3>NOIR</h3><a class="btn ghost full" href="https://wa.me/6283162228893" target="_blank" rel="noopener">CHAT ADMIN ↗</a></article></div>
+  <div class="channel"><div class="wa-icon">◉</div><div><p class="eyebrow">STAY UPDATED</p><h3>SALURAN LAGA ROWZY</h3><p>Ikuti saluran resmi untuk mendapatkan informasi terbaru seputar LAGA ROWZY.</p></div><a class="btn whatsapp" href="https://whatsapp.com/channel/0029VbCVAxwDuMRderTD5X24" target="_blank" rel="noopener">JOIN CHANNEL ↗</a></div>
+</section>
+</main>
+<footer><a class="brand" href="#home">LAGA ROWZY<span>•</span></a><p>TRUSTED SINCE 2025</p><div class="footer-links"><a href="https://whatsapp.com/channel/0029VbCVAxwDuMRderTD5X24" target="_blank" rel="noopener">JOIN WHATSAPP</a><a href="#contact">CONTACT ADMIN</a><a href="#home">BACK TO TOP ↑</a><a href="admin.html">ADMIN</a></div><small>© 2026 LAGA ROWZY. All Rights Reserved.</small></footer>
+<div class="toast" id="toast" role="status"></div>
+<div class="modal" id="detailModal"><div class="modal-box"><button class="modal-close" id="modalClose" aria-label="Tutup">×</button><span class="eyebrow" id="modalCategory"></span><h3 id="modalTitle"></h3><p id="modalBody"></p><small id="modalDate"></small></div></div>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script><script src="supabase.js"></script><script src="script.js"></script>
+</body></html>
