@@ -27,3 +27,16 @@
 
 /* Multi-page navigation */
 .page-links .content-card{display:block;transition:.2s}.page-links .content-card:hover{border-color:#328fe0;transform:translateY(-3px)}.page-links .text-link{display:inline-block;margin-top:18px}.fee-panel{display:grid;grid-template-columns:.8fr 1.2fr;gap:14px;background:var(--panel);border:1px solid var(--line);padding:22px}.fee-input label{display:block;font-size:9px;font-weight:800;letter-spacing:1px;color:#9eb0c8;margin-bottom:10px}.amount-field{display:flex;align-items:center;gap:8px;background:#080f1c;border:1px solid #263954;padding:0 14px;height:54px}.amount-field span{color:#5ebeff;font-weight:800}.amount-field input{width:100%;background:transparent;border:0;outline:0;color:#fff;font:700 18px Inter}.fee-input small{display:block;color:#7e90a8;font-size:10px;margin-top:8px}.fee-results{display:grid;grid-template-columns:1fr 1fr;gap:8px}.fee-results>div{padding:15px;background:#080f1c;border:1px solid #203751}.fee-results span{display:block;color:#8193aa;font-size:8px;letter-spacing:1px}.fee-results b{display:block;color:#eaf4ff;font-size:16px;margin-top:8px}.fee-results .fee-total{grid-column:1/-1;border-color:#286aa5}.fee-results .fee-total b{font-size:24px;color:#62c2ff}.fee-formula{font-size:10px;color:#7f91a9;margin-top:12px}.tier-filter{flex-wrap:nowrap;overflow-x:auto;padding-bottom:8px}.tier-filter button{white-space:nowrap;flex:none}@media(max-width:650px){.fee-panel{grid-template-columns:1fr}.fee-results b{font-size:14px}}
+
+
+/* Hero buttons: clear hierarchy and mobile sizing */
+.hero-actions{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+.hero-actions .btn{min-height:50px;padding:0 20px;gap:12px;border-radius:4px;white-space:nowrap;transition:transform .2s ease,box-shadow .2s ease,border-color .2s ease}
+.hero-actions .btn:hover{transform:translateY(-2px)}
+.hero-actions .btn-blue{background:transparent;border:1px solid #30435f;color:#c5d2e5;box-shadow:none}
+.hero-actions .btn-outline{background:linear-gradient(110deg,#1678ed,#35a9ff);border:1px solid #258bff;color:#fff;box-shadow:0 8px 28px #1682f344}
+.hero-actions .btn-outline:hover{box-shadow:0 10px 32px #1682f366}
+@media(max-width:580px){
+  .hero-actions{display:grid;grid-template-columns:1fr;gap:10px;width:min(100%,340px)}
+  .hero-actions .btn{width:100%;min-height:50px;padding:0 16px;font-size:10px;justify-content:center}
+}
